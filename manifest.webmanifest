@@ -1,0 +1,15 @@
+{
+  "name": "Zepto AI Shopping Agent",
+  "short_name": "Zepto Agent",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f5fa",
+  "theme_color": "#142b4b",
+  "description": "Local-first multilingual shopping assistant",
+  "categories": ["shopping", "lifestyle"],
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
